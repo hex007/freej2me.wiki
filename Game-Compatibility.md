@@ -12,5 +12,8 @@ eg: for Asphalt6 which has excess CPU usage
 
 | Game Name | Resolution | Crashes | Not Playable | Playable | Minor bugs | Full | Excess CPU Usage |
 |:----|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Shadow Walker          |240x320    |_|_|_|✓|_|_|
-|Asphalt 6              |320x240    |_|_|_|_|✓|✓|
+|Shadow Walker              |240 x 320    |_|_|_|✓|_|_|
+|Medal of Honor Airborne    |240 x 320    |_|_|_|_|✓|_|
+|PoP Two Thrones            |240 x 320    |_|_|_|_|✓|✓|
+||
+|Asphalt 6                  |320 x 240    |_|_|_|_|✓|✓|
