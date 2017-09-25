@@ -13,7 +13,9 @@ Screenshots : https://imgur.com/a/2vAeC
 
 | Game Name | Resolution | Crashes | Not Playable | Playable | Minor bugs | Full | Excess CPU Usage |
 |:----|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Shadow Walker              |240 x 320    |_|_|_|✓|_|_|
+|Shadow Walker              |240 x 320    |_|_|_|_|✓|_|
 |Medal of Honor Airborne    |240 x 320    |_|_|_|_|✓|_|
 |PoP Two Thrones            |240 x 320    |_|_|_|_|✓|✓|
+|Fantasy Warrior 2 Evil     |240 x 320    |_|_|✓|_|_|_|
 |Asphalt 6                  |320 x 240    |_|_|_|_|✓|✓|
+|Prince of Persia           |320 x 240    |_|_|_|_|✓|✓|
