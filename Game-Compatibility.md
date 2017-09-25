@@ -1,13 +1,16 @@
 ## List of games with their compatibility status
----
+----
+
 **Excess cpu usage** games cause a single core to max out. This can be taken care of using `cpulimit -l XX` where XX is the % of single core CPU usage.
 
 eg: for Asphalt6 which has excess CPU usage
 
 `$> cpulimit -l 70 java -jar freej2me-sdl.jar /home/saket/jsdl/Asphalt6.320x240.jar 320 240`
+
 ---
+
 
 | Game Name | Resolution | Crashes | Not Playable | Playable | Minor bugs | Full | Excess CPU Usage |
 |:----|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Shadow Walker  |240x320|_|_|_|✓
-|Asphalt 6      |320x240|_|_|_|_|✓|✓
+|Shadow Walker          |240x320    |_|_|_|✓|_|_|
+|Asphalt 6              |320x240    |_|_|_|_|✓|✓|
