@@ -18,5 +18,6 @@ Screenshots : https://imgur.com/a/2vAeC
 |PoP Two Thrones            |240 x 320    |_|_|_|_|✓|✓|
 |Zombie Infection           |240 x 320    |_|_|_|_|✓|✓|
 |Brothers in Arms           |240 x 320    |_|_|_|_|✓|_|
+|Contra 4                   |240 x 320    |_|_|_|_|✓|_|
 |Asphalt 6                  |320 x 240    |_|_|_|_|✓|✓|
 |Prince of Persia           |320 x 240    |_|_|_|_|✓|✓|
