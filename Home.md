@@ -19,5 +19,8 @@ Screenshots : https://imgur.com/a/2vAeC
 |Zombie Infection           |240 x 320    |_|_|_|_|✓|✓|
 |Brothers in Arms           |240 x 320    |_|_|_|_|✓|_|
 |Contra 4                   |240 x 320    |_|_|_|_|✓|_|
+|Asphalt 4 Elite Racing 2D  |240 x 320    |_|_|_|_|✓|✓|
+|Counter Strike 3D          |240 x 320    |_|_|_|_|✓|_|
+|Moto GP                    |240 x 320    |_|_|_|_|✓|_|
 |Asphalt 6                  |320 x 240    |_|_|_|_|✓|✓|
 |Prince of Persia           |320 x 240    |_|_|_|_|✓|✓|
